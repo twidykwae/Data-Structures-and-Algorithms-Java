@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+    <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="ROOT_SYNC" value="DONT_SYNC" />
+  </component>
+      <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="31OF5IReKhJZgGDSVEsxxGLdr9z" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+    <component name="RunManager" selected="Application.Hello World">
+    <configuration name="Binary Search" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="BinarySearch" />
+      <module name="p00_javaintro" />
+      <option name="PROGRAM_PARAMETERS" value="tiny-whitelist.txt tiny-testlist.txt" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Brute Force Search" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="BruteForceSearch" />
+      <module name="p00_javaintro" />
+      <option name="PROGRAM_PARAMETERS" value="tiny-whitelist.txt tiny-testlist.txt" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Hello World" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="HelloWorld" />
+      <module name="p00_javaintro" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="Application.Hello World" />
+      <item itemvalue="Application.Brute Force Search" />
+      <item itemvalue="Application.Binary Search" />
+    </list>
+  </component>
+    </project>
