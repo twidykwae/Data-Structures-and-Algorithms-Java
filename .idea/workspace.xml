@@ -3,7 +3,22 @@
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
-    <component name="FileTemplateManagerImpl">
+  <component name="ChangeListManager">
+    <list default="true" id="334d7058-cf59-44ec-8afd-900c73462104" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/BinarySearch.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/BinarySearch.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/BruteForceSearch.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/BruteForceSearch.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/HelloWorld.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/HelloWorld.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Class" />
@@ -14,7 +29,7 @@
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
     <option name="ROOT_SYNC" value="DONT_SYNC" />
   </component>
-      <component name="ProblemsViewState">
+  <component name="ProblemsViewState">
     <option name="selectedTabId" value="CurrentFile" />
   </component>
   <component name="ProjectColorInfo">{
@@ -26,11 +41,22 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-    <component name="RunManager" selected="Application.Hello World">
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Binary Search.executor": "Run",
+    "Application.Brute Force Search.executor": "Run",
+    "Application.Hello World.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="Application.Brute Force Search">
     <configuration name="Binary Search" type="Application" factoryName="Application">
       <option name="MAIN_CLASS_NAME" value="BinarySearch" />
       <module name="p00_javaintro" />
-      <option name="PROGRAM_PARAMETERS" value="tiny-whitelist.txt tiny-testlist.txt" />
+      <option name="PROGRAM_PARAMETERS" value="large-whitelist.txt large-testlist.txt" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -38,7 +64,7 @@
     <configuration name="Brute Force Search" type="Application" factoryName="Application">
       <option name="MAIN_CLASS_NAME" value="BruteForceSearch" />
       <module name="p00_javaintro" />
-      <option name="PROGRAM_PARAMETERS" value="tiny-whitelist.txt tiny-testlist.txt" />
+      <option name="PROGRAM_PARAMETERS" value="large-whitelist.txt large-testlist.txt" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -56,4 +82,14 @@
       <item itemvalue="Application.Binary Search" />
     </list>
   </component>
-    </project>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="334d7058-cf59-44ec-8afd-900c73462104" name="Changes" comment="" />
+      <created>1756658361978</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1756658361978</updated>
+    </task>
+    <servers />
+  </component>
+</project>
